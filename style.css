@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.home233{
+    padding-right: 40px;
+    font-size: 18px;
+    
+}
+
+.honekicu1:hover{
+    background-color: rgba(226, 243, 240, 0.836);
+    color: rgb(204, 17, 17);
+    transition: 0.5;
+    border-radius: 2px;
+}
+
+.heor01{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.322),rgba(0, 0, 0, 0.253)), url(images/6655.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 570px;
+    
+}
+
+.heor02{
+    padding-top: 100px;
+}
+
+
+.heor005:hover{
+    background-color: aqua;
+
+}
+
+.services22{
+
+    padding-top: 70px;
+}
+
+.cardh1{
+    transition: all .5s;
+}
+
+.cardh1:hover{
+    box-shadow: 3px 3px 10px gray;
+    transform: translateY(20px);
+   transition: all 1s;
+   color: rgba(170, 82, 82, 0.884);
+    
+}
+
+.smart022{
+    padding-top: 100px;
+}
+
+.butt02{
+    
+    padding: 10px 25px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    background-color: rgba(185, 79, 79, 0.822);
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: all .5s;
+}
+
+
+.butt02:hover{
+   background-color: rgba(149, 25, 18, 0.5);
+   color: rgba(78, 69, 73, 0.753);
+   transition: all 1s;
+   transform: translateY(10px);
+}
+
+
+.para022{
+    text-align: justify;
+}
+
+.primary02{
+    background: rgba(142, 199, 199, 0.815);
+    transition: all 0.5s;
+    
+}
+
+.primary02:hover{
+
+    background-color: rgba(90, 231, 224, 0.932);
+    transform: translate(10px, 10px);
+    transition: all 1s;
+    color: rgba(170, 82, 82, 0.884);
+}
+
+
+.button004{
+
+    padding: 10px 25px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    background-color: rgba(185, 79, 79, 0.822);
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: all 0.5;
+}
+
+.button004:hover{
+ 
+    background-color: rgba(138, 84, 34, 0.767);
+    color: rgba(80, 53, 53, 0.938);
+    transform: translateX(5px);
+    transition: all 1s;
+  }
+
+
+.card00222{
+
+    transition: all 0.5s;
+}
+
+
+
+.card00222:hover{
+    transform: scale(.7);
+    color: rgba(173, 64, 64, 0.637);
+    transition: all 1s;
+}
+
+.letter01{
+
+    letter-spacing: 4px;
+}
+
+.ims0333{
+    height: 20pxpx;
+    width: 100px;
+    padding-left: 10px;
+    border-radius: 50%;
+    
+   
+}
+
+.card88888{
+
+     transition: all 0.5s;
+}
+
+.card88888:hover{
+
+    
+    box-shadow: 3px 3px 10px gray;
+    color: rgba(185, 82, 82, 0.795);
+    transform: scale(1.05);
+    transition: all 1s;
+    background-color: whitesmoke;
+}
+
+.parallex003{
+    background-image: url(images/color1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 50px;
+
+    
+}
+
+.blog003{
+
+    top: 100px;
+    right: 100px;
+    color: white;
+    font-size: 30px;
+    transition: all 0.5s;
+    
+
+}
+
+.blog003:hover{
+
+    transform: scale(1.2);
+    transition: all 0.5s;
+    color: rgba(8, 8, 8, 0.918);
+  
+    
+    
+}
+
+.blog998{
+
+    transition: all 0.5s;
+}
+
+.blog998:hover{
+
+    transform: scale(1.2);
+    transition: all 0.5s;   
+    
+}
+
+.fillup33{
+    
+     background-color: #023364;
+    font-size: 30px;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+.footer99{
+    background-color: #023364;
+  
+}
+
